@@ -1,0 +1,6 @@
+{
+  "name": "DataLab Academy",
+  "description": "Interactive SQL, Python, and R learning platform with live in-browser execution, business datasets, coding exercises, assessments, and interview prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
